@@ -1,0 +1,17 @@
+# cocotb & Icarus Verilog build outputs
+tb/sim_build/
+sim_build/
+results.xml
+*.vcd
+*.fst
+*.vvp
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# OS / Editor junk
+.DS_Store
+.vscode/
